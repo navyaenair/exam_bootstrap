@@ -1,0 +1,91 @@
+.login {
+  margin-left: 100px;
+}
+
+.navbar {
+  background-color: white; 
+}
+.navbar a {
+  color: black !important; 
+}
+.login {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.nav-link {
+  color: black;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: rgb(23, 192, 235);
+}
+
+.login a:hover {
+  color: rgb(23, 192, 235);
+}
+
+
+.hero {
+  background: #eceadf;
+  padding: 60px 0;
+}
+.hero img {
+  max-width: 100%;
+}
+
+.btn-orange {
+  background-color: #e2491f;
+  color: white;
+}
+.btn-orange:hover {
+  background-color: #e55b30;
+  color: white;
+}
+.btn-blue {
+  background-color: #00bcd4;
+  color: white;
+}
+.btn-blue:hover {
+  background-color: #00a3bb;
+  color: white;
+}
+
+.product-img {
+  height: 250px;
+  object-fit: cover;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+.product-card {
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+.product-card img {
+  height: 200px;
+  object-fit: contain;
+}
+
+.about {
+  background: #f8f9fa;
+  padding: 60px 0;
+}
+.blog img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.blog3{
+    background-color: rgb(0, 183, 255);
+    color: white;
+}
+
+.contact {
+      padding: 60px 0;
+    }
